@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.nutrimkr/mcp",
+  "title": "NutriMkr \u2014 FDA 21 CFR Label, Prop 65 & CPG Compliance Screener",
+  "description": "FDA label math and CPG rule screening: Nutrition and Supplement Facts, claims, Prop 65, state laws.",
+  "version": "2.0.0",
+  "websiteUrl": "https://nutrimkr.com",
+  "repository": {
+    "url": "https://github.com/mkro11/nutrimkr",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/mkro11/nutrimkr/main/assets/nutrimkr-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "2048x2048"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/mkro11/nutrimkr/main/assets/nutrimkr-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.nutrimkr.com/mcp"
+    }
+  ]
+}

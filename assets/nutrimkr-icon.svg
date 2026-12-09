@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" shape-rendering="geometricPrecision" role="img" aria-label="NutriMkr">
+  <rect width="1024" height="1024" fill="#111110"/>
+  <g transform="translate(132, 132) scale(3.8)">
+    <path d="M96.000 10.309 A8.000 8.000 0 0 1 104.000 10.309 L175.674 51.691 A8.000 8.000 0 0 1 179.674 58.619 L179.674 141.381 A8.000 8.000 0 0 1 175.674 148.309 L104.000 189.691 A8.000 8.000 0 0 1 96.000 189.691 L24.326 148.309 A8.000 8.000 0 0 1 20.326 141.381 L20.326 58.619 A8.000 8.000 0 0 1 24.326 51.691 Z" fill="#0F766E"/>
+  <rect x="54" y="46" width="92" height="108" fill="#F6F3EC"/>
+  <rect x="64" y="58" width="72" height="14" fill="#0F766E"/>
+  <rect x="64" y="80" width="72" height="7" fill="#0F766E"/>
+  <rect x="64" y="96" width="52" height="5" fill="#0F766E"/>
+  <rect x="122" y="96" width="14" height="5" fill="#0F766E"/>
+  <rect x="64" y="110" width="46" height="5" fill="#0F766E"/>
+  <rect x="122" y="110" width="14" height="5" fill="#0F766E"/>
+  <rect x="64" y="124" width="54" height="5" fill="#0F766E"/>
+  <rect x="122" y="124" width="14" height="5" fill="#0F766E"/>
+  <rect x="64" y="138" width="72" height="7" fill="#0F766E"/>
+  </g>
+</svg>
